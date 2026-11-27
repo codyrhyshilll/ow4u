@@ -49,7 +49,7 @@ window.OW4U = {
   /* ---------- MOVING HOUSE ----------
      If the hub ever moves to a new address, put the new address here.
      Everyone who scans an old QR code is sent straight there. */
-  redirect: "",
+  redirect: "https://onewardrobe4u.github.io/",
 
   /* ---------- VISIT COUNTER (optional, free, no cookies) ----------
      Your GoatCounter code, e.g. "ow4u" for ow4u.goatcounter.com. */
